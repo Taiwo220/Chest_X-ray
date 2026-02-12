@@ -1,0 +1,64 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+venv/
+newlib/
+.venv/
+
+# ===============================
+# Jupyter Notebook
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Dataset (IMPORTANT)
+# ===============================
+chest_xray/
+archive.zip
+*.zip
+
+# If dataset is inside another folder:
+chest_xray/
+datasets/
+
+# ===============================
+# Model Files
+# ===============================
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+checkpoints/
+saved_model/
+models/
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE Files
+# ===============================
+.vscode/
+.idea/
+
+# ===============================
+# Temporary Files
+# ===============================
+*.tmp
+*.temp
